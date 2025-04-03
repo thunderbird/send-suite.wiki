@@ -1,4 +1,8 @@
-## Getting Started with Thunderbird Send Web Client
+## Video tutorial
+
+<https://www.loom.com/share/091709dba96d4ca2abc3ede3ac19b938>
+
+## Step by step guide
 
 \
 **1. Introduction** [[0:00](https://www.loom.com/share/091709dba96d4ca2abc3ede3ac19b938?t=0)](https://www.loom.com/share/091709dba96d4ca2abc3ede3ac19b938?t=0)
@@ -99,6 +103,3 @@
 - This concludes the tutorial on sending and receiving files using the Thunderbird Send Web Client.
 - Thank you for watching!
 
-### Link to Loom
-
-<https://www.loom.com/share/091709dba96d4ca2abc3ede3ac19b938>
