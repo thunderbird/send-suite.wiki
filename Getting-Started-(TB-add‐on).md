@@ -1,8 +1,8 @@
-## Getting Started with Thunderbird Send for Encrypted File Transfer
-
 ### Video tutorial
 
 <https://www.loom.com/share/37cec9c40c634f499d7e5ab8228c1af9>
+
+### Step by step guide
 
 \
 **Step 1: Open Thunderbird Application** [[0:00](https://www.loom.com/share/37cec9c40c634f499d7e5ab8228c1af9?t=0)](https://www.loom.com/share/37cec9c40c634f499d7e5ab8228c1af9?t=0)
