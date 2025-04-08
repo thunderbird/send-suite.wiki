@@ -102,6 +102,6 @@
 
 - Ensure all components are running smoothly and thank you for following the guide.
 
-### Link to Loom
+### Video walkthrough
 
 <https://www.loom.com/share/24bf5aacdddb4a119cc3b83e3e881f01>
